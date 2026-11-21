@@ -56,6 +56,7 @@ def test_urls():
     assert normalize_url("https://jobs.lever.co/acme/123/?utm_source=x&lever-source=y") == "https://jobs.lever.co/acme/123?lever-source=y"
     assert ats_from_url("https://acme.wd3.myworkdayjobs.com/en-US/careers/job/1") == "workday"
     assert ats_from_url("https://boards.greenhouse.io/acme/jobs/1") == "greenhouse"
+    assert ats_from_url("https://acme.careers-page.com/jobs/1") == "manatal"
     assert slugify("Scalable Capital GmbH") == "scalable-capital"
 
 

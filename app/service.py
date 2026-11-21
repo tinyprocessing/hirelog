@@ -24,6 +24,7 @@ ATS_HOSTS = {
     "phenompeople.com": "phenom", "linkedin.com": "linkedin_easy_apply", "join.com": "join", "factorialhr.com": "factorial",
     "hh.ru": "headhunter", "hh.kz": "headhunter", "hh.uz": "headhunter", "rabota.by": "headhunter",
     "career.habr.com": "habr_career", "superjob.ru": "superjob", "infojobs.net": "infojobs", "tecnoempleo.com": "tecnoempleo", "csod.com": "cornerstone",
+    "careers-page.com": "manatal",
 }
 TRACKING = re.compile(r"^(utm_\w*|gh_src|ref|refId|trackingId|trk|src|source|lipi|currentJobId|eBP|position)$", re.I)
 
