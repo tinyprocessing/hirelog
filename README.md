@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-server-blue)](https://hirelog.dev/mcp)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-3776AB.svg)](https://www.python.org/)
+[![tinyprocessing/hirelog MCP server](https://glama.ai/mcp/servers/tinyprocessing/hirelog/badges/score.svg)](https://glama.ai/mcp/servers/tinyprocessing/hirelog)
 
 Live service: **[hirelog.dev](https://hirelog.dev)** · Design: [docs/DESIGN.md](docs/DESIGN.md) · Agent playbook: [docs/PLAYBOOK.md](docs/PLAYBOOK.md)
 
