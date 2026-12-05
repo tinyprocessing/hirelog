@@ -25,6 +25,7 @@ ATS_HOSTS = {
     "hh.ru": "headhunter", "hh.kz": "headhunter", "hh.uz": "headhunter", "rabota.by": "headhunter",
     "career.habr.com": "habr_career", "superjob.ru": "superjob", "infojobs.net": "infojobs", "tecnoempleo.com": "tecnoempleo", "csod.com": "cornerstone",
     "careers-page.com": "manatal",
+    "ats.rippling.com": "rippling", "screenloop.com": "screenloop", "comeet.com": "comeet", "comeet.co": "comeet",
 }
 TRACKING = re.compile(r"^(utm_\w*|gh_src|ref|refId|trackingId|trk|src|source|lipi|currentJobId|eBP|position)$", re.I)
 

@@ -29,7 +29,8 @@ ATS_SEED = [("workday", "Workday"), ("greenhouse", "Greenhouse"), ("ashby", "Ash
             ("icims", "iCIMS"), ("taleo", "Taleo"), ("breezy", "Breezy HR"), ("jobvite", "Jobvite"), ("join", "JOIN"),
             ("factorial", "Factorial"), ("headhunter", "HeadHunter (hh.ru)"), ("habr_career", "Habr Career"),
             ("superjob", "SuperJob"), ("infojobs", "InfoJobs"), ("tecnoempleo", "Tecnoempleo"), ("cornerstone", "Cornerstone OnDemand"),
-            ("manatal", "Manatal"), ("inhouse", "In-house careers site (company's own form)")]
+            ("manatal", "Manatal"), ("inhouse", "In-house careers site (company's own form)"),
+            ("rippling", "Rippling ATS"), ("screenloop", "Screenloop"), ("comeet", "Comeet")]
 
 mcp_http = mcp.streamable_http_app(
     streamable_http_path="/mcp", stateless_http=True, json_response=True,
